@@ -42,13 +42,12 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://repochat.vercel.app"
+        "https://repo-chat-delta.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 # ==========================================
 # STORAGE CONFIGURATION
