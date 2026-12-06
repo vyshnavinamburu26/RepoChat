@@ -28,7 +28,7 @@ Download
 
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000/api";
+const API_URL = "https://repochat-backend-5ei4.onrender.com/api";
 
 
 function groupChatHistory(chats) {
